@@ -1,0 +1,15 @@
+name: UabeaIOS
+targets:
+  UabeaIOS:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources: [App]
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: STEVEN UABEA
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.steven.uabea
